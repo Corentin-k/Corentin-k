@@ -35,9 +35,9 @@
 ---
 
 # Hi, I'm Corentin 👋
-
-Robotics & embedded systems enthusiast • 4th-year engineering student (EFREI Paris).    
-Currently seeking a 20-week internship (Nov 3, 2025 → Apr 3, 2026) in embedded systems applied to robotics or drones.
+Robotics & embedded systems enthusiast • 4th-year engineering student at EFREI Paris.
+<br/>
+Currently seeking a final-year apprenticeship in Embedded Systems for 2026-2027, with a focus on robotics, drones, or low-level development.
 
 ---
 
@@ -62,6 +62,7 @@ Currently seeking a 20-week internship (Nov 3, 2025 → Apr 3, 2026) in embedded
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
 ![VHDL](https://img.shields.io/badge/VHDL-783CBD?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=for-the-badge)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white&style=for-the-badge)
 
@@ -77,6 +78,8 @@ Currently seeking a 20-week internship (Nov 3, 2025 → Apr 3, 2026) in embedded
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white&style=for-the-badge)
+![Vivado](https://img.shields.io/badge/Xilinx%20Vivado-880000?style=for-the-badge)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-FF8F00?logo=platformio&logoColor=white&style=for-the-badge)
 ![UML](https://img.shields.io/badge/UML-6E4C13?style=for-the-badge)
 ![3D Printing](https://img.shields.io/badge/3D%20Printing-FF6F00?style=for-the-badge)
 ![Laser Cutting](https://img.shields.io/badge/Laser%20Cutting-FFB300?style=for-the-badge)
@@ -94,6 +97,7 @@ Currently seeking a 20-week internship (Nov 3, 2025 → Apr 3, 2026) in embedded
 
 | Project | What it is | Focus Areas |
 |---------|------------|-------------|
+| [Eurobot 2024](https://github.com/Crobotic-Efrei) | Autonomous robot for the French Robotics Cup | Distributed architecture (RPi/STM32), odometry, strategy |
 | [VHDL-LogiGame](https://github.com/Corentin-k/VHDL-LogiGame) | Small interactive logic/game system on FPGA | ALU, instruction memory, modular VHDL |
 | [croboticArm](https://github.com/ice-efrei/croboticArm) | Collaborative robotic arm platform | PCB design, control logic, Raspberry Pi |
 | [Home-Vue](https://github.com/Corentin-k/Home-Vue) | Personal modular dashboard | Vue.js, components, state |
@@ -103,15 +107,13 @@ Currently seeking a 20-week internship (Nov 3, 2025 → Apr 3, 2026) in embedded
 ---
 
 ## 🌱 Learning Path
-- Deeper ROS 2 node orchestration
-- BuildRoot customization (minimal images)
-- STM32 peripheral deep dive
-- Real-time constraints & timing analysis
-- Sensor fusion experiments
-- 
+- **Upcoming Semester:** Computer Vision, Advanced Mobile Robotics (SLAM, Kalman filters), AI, and Control Theory.
+- **Personal Focus:** Deeper ROS 2 node orchestration, BuildRoot customization, and real-time constraints analysis.
+
 ---
 
 ## ✨ Highlights
+- Vice-President of `Crobotic`, the university robotics club.
 - Designed & fabricated a custom PCB (KiCad)
 - Built FPGA components (logic + memory)
 - Guided peers in makerspace environment
@@ -129,5 +131,3 @@ Currently seeking a 20-week internship (Nov 3, 2025 → Apr 3, 2026) in embedded
 ![Streak](https://streak-stats.demolab.com?user=Corentin-k&theme=transparent)
 
 </div>
-
-
