@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=wave&height=260&color=0:0F2027,50:203A43,100:2C5364&text=Corentin%20Kervagoret&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&fontSize=48&desc=Electronics%20Design%20%26%20Embedded%20Systems&descAlign=50&descAlignY=70&animation=fadeIn" alt="Corentin Kervagoret - Electronics Design & Embedded Systems Hero Banner" />
 </p>
@@ -12,6 +11,7 @@
 </p>
 
 ---
+
 # Hi, I'm Corentin 👋
 
 Electronics design & embedded systems enthusiast • **5th-year engineering student at EFREI Paris**, majoring in **Embedded Systems & Robotics**.
@@ -167,3 +167,12 @@ Autonomous competition robot built with the EFREI robotics club, in the [EFROBOT
 - Semester abroad at **Concordia University** (Montréal, Canada) — courses in English
 - Autonomous robotics for the **French Robotics Cup** with EFROBOT (Raspberry Pi + STM32)
 
+---
+
+## 📊 GitHub Snapshot
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Corentin-k&show_icons=true&theme=transparent&rank_icon=github" alt="Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Corentin-k&layout=compact&theme=transparent&exclude_repo=Corentin-k" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Corentin-k&theme=transparent" alt="Streak" />
+</p>
