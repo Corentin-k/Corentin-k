@@ -55,16 +55,18 @@ My final-year team project: **EduArm**, an educational robotic arm. My part is t
 
 ### 🤖 EFROBOT — French Robotics Cup Robot
 
-Autonomous competition robot built with the EFREI robotics club, in the [EFROBOT](https://github.com/EFROBOT) organization.
+Autonomous competition robot built with the EFREI robotics club, in the [EFROBOT](https://github.com/EFROBOT) organization. My part includes the **robot's main PCB**, which I designed.
 
+- **Robot PCB designed in KiCad** around a **Nucleo-L476RG**: **TMC2209** stepper drivers, H-bridge, encoder inputs, 12 V power stage with 5 V / 3.3 V rails, fuses and emergency stop — schematic, routing, assembly and bring-up on the real robot
 - **Low-level code in C** on **STM32L476**: motor control, odometry, sensors and actuators
 - **Main unit in Python** on **Raspberry Pi**: strategy, lidar, camera, communication with the STM32
 - Distributed Raspberry Pi / STM32 architecture, integrated and tested on the real robot
 
+🔗 Robot PCB: https://github.com/EFROBOT/efrobot-pcb/tree/main/pcb-robot
 🔗 Low-level: https://github.com/EFROBOT/STM32_EFROBOT
 🔗 Main unit: https://github.com/EFROBOT/robot-main
 
-**Stack:** C • Python • STM32 • Raspberry Pi • Lidar • Computer Vision
+**Stack:** KiCad • C • Python • STM32 • Raspberry Pi • Lidar • Computer Vision
 
 ---
 
@@ -142,6 +144,7 @@ Autonomous competition robot built with the EFREI robotics club, in the [EFROBOT
 | ⭐ [EduArm — Motor Driver PCB](https://github.com/EduArmProject/eduarm-motor-driver-pcb) | Daisy-chained CAN FD stepper driver board for an educational robotic arm | **Full board design**: schematic, 4-layer routing, component selection, manufacturing files | KiCad, STM32G431, TMC2209, AS5047P, CAN FD |
 | [EduArm — Motor Driver Firmware](https://github.com/EduArmProject/eduarm-motor-driver-firmware) | Firmware running on the board above | Closed-loop control, homing, custom CAN FD protocol | C, STM32CubeIDE, CAN FD, SPI, UART |
 | [VHDL-LogiGame](https://github.com/Corentin-k/Project-M1-VHDL-LogiGame) | Modular logic / game system on FPGA | ALU, instruction memory, FSM, testbenches for every core entity | VHDL, Vivado, GHDL, GTKWave, Arty A7 |
+| [EFROBOT — Robot PCB](https://github.com/EFROBOT/efrobot-pcb/tree/main/pcb-robot) | Main board of our French Robotics Cup robot | **Robot PCB design**: schematic, routing, power stage, assembly and bring-up (the PAMI boards in the same repository are not mine) | KiCad, Nucleo-L476RG, TMC2209, H-bridge, encoders |
 | [EFROBOT — STM32](https://github.com/EFROBOT/STM32_EFROBOT) | Low-level code of our French Robotics Cup robot | Motor control, odometry, sensors & actuators | C, STM32L476 |
 | [EFROBOT — Main Unit](https://github.com/EFROBOT/robot-main) | Main unit of the same robot | Strategy, lidar, camera, STM32 communication | Python, Raspberry Pi |
 | [Home-Vue](https://github.com/Corentin-k/Home-Vue) | Home automation dashboard controlling an ESP32 | Full project: Vue.js interface + ESP32 firmware (DHT11, WS2812B LED strip) | Vue.js, TypeScript, ESP32, C++ |
@@ -165,7 +168,7 @@ Autonomous competition robot built with the EFREI robotics club, in the [EFROBOT
 - **FabLab Supervisor** at EFREI Innovation Lab — training peers on 3D printer, laser cutter, CNC and PCB fabrication
 - Vice-President of **ICE & Crobotic**, the EFREI robotics club (2022–2026)
 - Semester abroad at **Concordia University** (Montréal, Canada) — courses in English
-- Autonomous robotics for the **French Robotics Cup** with EFROBOT (Raspberry Pi + STM32)
+- Designed the **EFROBOT robot PCB in KiCad** (Nucleo-L476RG, TMC2209 drivers, H-bridge, encoders, 12 V power stage) for the **French Robotics Cup**, plus low-level STM32 code in the distributed Raspberry Pi + STM32 architecture
 
 ---
 
